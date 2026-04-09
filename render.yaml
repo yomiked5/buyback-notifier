@@ -1,0 +1,12 @@
+services:
+  - type: worker
+    name: buyback-notifier
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m src.anomaly_scanner --watchlist config/watchlist.csv
+    envVars:
+      - key: POLYGON_API_KEY
+        sync: false
+      - key: SLACK_WEBHOOK_URL
+        sync: false

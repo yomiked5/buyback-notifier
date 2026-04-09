@@ -1,0 +1,16 @@
+ticker,sector_etf,buyback_watch,avg_dollar_volume_min,earnings_date,blackout_days_before_earnings,notes
+ORCL,XLK,TRUE,50000000,2026-06-15,21,Historic user example
+AAPL,XLK,TRUE,100000000,2026-05-02,21,Cash-rich mega-cap
+MSFT,XLK,TRUE,100000000,2026-04-24,21,Cash-rich mega-cap
+META,XLC,TRUE,100000000,2026-04-29,21,Flow-heavy mega-cap
+AMZN,XLY,FALSE,100000000,2026-05-01,21,Can still show anomalies without buyback attribution
+CSCO,XLK,TRUE,30000000,2026-05-14,21,Mature tech
+QCOM,XLK,TRUE,30000000,2026-05-01,21,Mature tech
+ADBE,XLK,TRUE,30000000,2026-06-12,21,Software
+TXN,XLK,TRUE,30000000,2026-04-23,21,Semis
+LOW,XLY,TRUE,30000000,2026-05-21,21,Consumer
+HD,XLY,TRUE,50000000,2026-05-14,21,Consumer
+JPM,XLF,TRUE,50000000,2026-04-12,21,Financials
+GS,XLF,TRUE,30000000,2026-04-16,21,Financials
+CAT,XLI,TRUE,30000000,2026-04-28,21,Industrials
+DE,XLI,TRUE,30000000,2026-05-16,21,Industrials
